@@ -1,0 +1,319 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Categories â€” THE IVORY SHELF</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="announcement-bar">
+    Complimentary Linen Bookmark &amp; Gift Wrapping on Orders Over $65 &mdash; <span>Free Standard Shipping</span>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-emblem">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">THE IVORY SHELF</span>
+          <span class="brand-sub">A World of Stories, A Shelf of Dreams</span>
+        </span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </label>
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="categories.html" class="active">Categories</a></li>
+          <li><a href="shop.html#bestsellers">Bestsellers</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <form action="shop.html" method="get" class="nav-search" role="search">
+            <input type="search" name="q" placeholder="Search titles, authors..." aria-label="Search books">
+            <button type="submit" aria-label="Search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+          </form>
+          <a href="account.html" class="icon-btn" aria-label="My Account"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></a>
+          <a href="wishlist.html" class="icon-btn" aria-label="Wishlist"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg><span class="icon-badge">3</span></a>
+          <a href="cart.html" class="icon-btn" aria-label="Shopping Cart"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="icon-badge">2</span></a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner page-banner-center">
+      <div class="container">
+        <span class="eyebrow">Eleven Literary Rooms</span>
+        <h1>Book Categories</h1>
+        <p>Wander through our curated shelvesâ€”from timeless fiction and candlelit mysteries to quiet poetry and scholarly monographs.</p>
+      </div>
+    </section>
+
+    <div class="genre-strip">
+      <div class="container">
+        <div class="genre-pills">
+          <a href="#fiction">Fiction</a>
+          <a href="#romance">Romance</a>
+          <a href="#mystery">Mystery &amp; Thriller</a>
+          <a href="#fantasy">Fantasy</a>
+          <a href="#scifi">Science Fiction</a>
+          <a href="#selfhelp">Self-Help</a>
+          <a href="#biography">Biography</a>
+          <a href="#history">History</a>
+          <a href="#poetry">Poetry</a>
+          <a href="#academic">Academic Books</a>
+          <a href="#children">Children's Books</a>
+        </div>
+      </div>
+    </div>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="cat-cards-grid">
+          <!-- 1. Fiction -->
+          <article class="cat-card" id="fiction">
+            <div class="cat-card-media">
+              <img src="images/cover-conservatory.jpg" alt="Fiction Books">
+              <span class="cat-count">2,480 Books</span>
+            </div>
+            <div class="cat-card-body">
+              <h2>Fiction</h2>
+              <p>Prize-winning contemporary novels, translated world literature, and timeless character studies bound to linger long after the final chapter.</p>
+              <div class="cat-card-footer">
+                <span class="cat-note">Editorial Heart</span>
+                <a href="shop.html" class="btn btn-primary btn-sm">Explore</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Romance -->
+          <article class="cat-card" id="romance">
+            <div class="cat-card-media">
+              <img src="images/cover-mediterranean.jpg" alt="Romance Books">
+              <span class="cat-count">1,140 Books</span>
+            </div>
+            <div class="cat-card-body">
+              <h2>Romance</h2>
+              <p>Epistolary love stories, sweeping historical courtships, and sun-drenched Mediterranean tales of longing and devotion.</p>
+              <div class="cat-card-footer">
+                <span class="cat-note">Timeless Devotion</span>
+                <a href="shop.html" class="btn btn-primary btn-sm">Explore</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Mystery & Thriller -->
+          <article class="cat-card" id="mystery">
+            <div class="cat-card-media">
+              <img src="images/cover-mystery.jpg" alt="Mystery and Thriller Books">
+              <span class="cat-count">1,320 Books</span>
+            </div>
+            <div class="cat-card-body">
+              <h2>Mystery &amp; Thriller</h2>
+              <p>Atmospheric locked-room puzzles, Victorian detective noir, and taut psychological suspense crafted for late-night reading.</p>
+              <div class="cat-card-footer">
+                <span class="cat-note">Candlelit Suspense</span>
+                <a href="shop.html" class="btn btn-primary btn-sm">Explore</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Fantasy -->
+          <article class="cat-card" id="fantasy">
+            <div class="cat-card-media">
+              <img src="images/cover-fantasy.jpg" alt="Fantasy Books">
+              <span class="cat-count">1,590 Books</span>
+            </div>
+            <div class="cat-card-body">
+              <h2>Fantasy</h2>
+              <p>Enchanted kingdoms, folklore-rich mythologies, and lyrical high-fantasy epics in gilded collector hardcovers.</p>
+              <div class="cat-card-footer">
+                <span class="cat-note">Mythic Worlds</span>
+                <a href="shop.html" class="btn btn-primary btn-sm">Explore</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Science Fiction -->
+          <article class="cat-card" id="scifi">
+            <div class="cat-card-media">
+              <img src="images/cover-celestial.jpg" alt="Science Fiction Books">
+              <span class="cat-count">890 Books</span>
+            </div>
+            <div class="cat-card-body">
+              <h2>Science Fiction</h2>
+              <p>Speculative futures, philosophical space odysseys, and visionary portraits of distant constellations and human ingenuity.</p>
+              <div class="cat-card-footer">
+                <span class="cat-note">Speculative Horizons</span>
+                <a href="shop.html" class="btn btn-primary btn-sm">Explore</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Self-Help -->
+          <article class="cat-card" id="selfhelp">
+            <div class="cat-card-media">
+              <img src="images/about-editorial.jpg" alt="Self-Help Books">
+              <span class="cat-count">760 Books</span>
+            </div>
+            <div class="cat-card-body">
+              <h2>Self-Help</h2>
+              <p>Thoughtful guides on creative craft, mindful living, quiet resilience, and cultivating intentional daily rituals.</p>
+              <div class="cat-card-footer">
+                <span class="cat-note">Intentional Living</span>
+                <a href="shop.html" class="btn btn-primary btn-sm">Explore</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Biography -->
+          <article class="cat-card" id="biography">
+            <div class="cat-card-media">
+              <img src="images/promo-collection.jpg" alt="Biography Books">
+              <span class="cat-count">640 Books</span>
+            </div>
+            <div class="cat-card-body">
+              <h2>Biography</h2>
+              <p>Intimate memoirs, collected letters, and definitive portraits of artists, explorers, thinkers, and literary pioneers.</p>
+              <div class="cat-card-footer">
+                <span class="cat-note">Remarkable Lives</span>
+                <a href="shop.html" class="btn btn-primary btn-sm">Explore</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. History -->
+          <article class="cat-card" id="history">
+            <div class="cat-card-media">
+              <img src="images/hero-bookstore.jpg" alt="History Books">
+              <span class="cat-count">980 Books</span>
+            </div>
+            <div class="cat-card-body">
+              <h2>History</h2>
+              <p>Richly illustrated chronicles, maritime cartography, cultural micro-histories, and sweeping narratives of vanished eras.</p>
+              <div class="cat-card-footer">
+                <span class="cat-note">Archival Chronicles</span>
+                <a href="shop.html" class="btn btn-primary btn-sm">Explore</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 9. Poetry -->
+          <article class="cat-card" id="poetry">
+            <div class="cat-card-media">
+              <img src="images/cover-poetry.jpg" alt="Poetry Books">
+              <span class="cat-count">740 Books</span>
+            </div>
+            <div class="cat-card-body">
+              <h2>Poetry</h2>
+              <p>Bilingual anthologies, contemporary lyric verse, and pocket-sized cotton-paper editions made to be underlined and treasured.</p>
+              <div class="cat-card-footer">
+                <span class="cat-note">Lyrical Editions</span>
+                <a href="shop.html" class="btn btn-primary btn-sm">Explore</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10. Academic Books -->
+          <article class="cat-card" id="academic">
+            <div class="cat-card-media">
+              <img src="images/cover-mediterranean.jpg" alt="Academic Books">
+              <span class="cat-count">1,100 Books</span>
+            </div>
+            <div class="cat-card-body">
+              <h2>Academic Books</h2>
+              <p>Authoritative university press texts spanning classical rhetoric, architecture, philosophy, linguistics, and natural sciences.</p>
+              <div class="cat-card-footer">
+                <span class="cat-note">Scholarly Rigor</span>
+                <a href="shop.html" class="btn btn-primary btn-sm">Explore</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11. Children's Books -->
+          <article class="cat-card" id="children">
+            <div class="cat-card-media">
+              <img src="images/cover-fantasy.jpg" alt="Children's Books">
+              <span class="cat-count">920 Books</span>
+            </div>
+            <div class="cat-card-body">
+              <h2>Children's Books</h2>
+              <p>Heirloom illustrated storybooks, woodland fables, and imaginative chapter books designed to spark a lifelong love of reading.</p>
+              <div class="cat-card-footer">
+                <span class="cat-note">Young Wonder</span>
+                <a href="shop.html" class="btn btn-primary btn-sm">Explore</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="brand-emblem"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+            <span class="brand-text"><span class="brand-name">THE IVORY SHELF</span><span class="brand-sub">A World of Stories, A Shelf of Dreams.</span></span>
+          </a>
+          <p class="footer-desc">An independent literary sanctuary celebrating enduring storytelling, fine bookbinding, and the quiet joy of turning a fresh page.</p>
+          <div class="social-links">
+            <a href="contact.html" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="contact.html" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="contact.html" aria-label="Twitter"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Bookshop</h4>
+          <ul>
+            <li><a href="shop.html">All Books</a></li>
+            <li><a href="categories.html">Book Categories</a></li>
+            <li><a href="shop.html#bestsellers">Bestsellers</a></li>
+            <li><a href="book-details.html">Featured Edition</a></li>
+            <li><a href="about.html">Our Story</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Reader Services</h4>
+          <ul>
+            <li><a href="account.html">My Account</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+            <li><a href="login.html">Sign In / Register</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Flagship Salon</h4>
+          <ul>
+            <li>421 Veranda Lane, Literary Quarter</li>
+            <li>Mon &ndash; Sat: 9:30 AM &ndash; 8:30 PM</li>
+            <li>Sunday: 11:00 AM &ndash; 6:00 PM</li>
+            <li><a href="mailto:concierge@theivoryshelf.com">concierge@theivoryshelf.com</a></li>
+            <li><a href="contact.html">Contact &amp; Inquiries &rarr;</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 THE IVORY SHELF. All rights reserved.</p>
+        <p>Crafted with HTML5 &amp; CSS3 &bull; &ldquo;Lose Yourself in Stories. Find Yourself in Pages.&rdquo;</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

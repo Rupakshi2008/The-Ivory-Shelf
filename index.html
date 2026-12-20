@@ -1,0 +1,716 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE IVORY SHELF â€” Lose Yourself in Stories. Find Yourself in Pages.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="announcement-bar">
+    Complimentary Linen Bookmark &amp; Gift Wrapping on Orders Over $65 &mdash; <span>Free Standard Shipping</span>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo" aria-label="The Ivory Shelf Home">
+        <span class="brand-emblem">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">THE IVORY SHELF</span>
+          <span class="brand-sub">A World of Stories, A Shelf of Dreams</span>
+        </span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </label>
+
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="shop.html#bestsellers">Bestsellers</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <form action="shop.html" method="get" class="nav-search" role="search">
+            <input type="search" name="q" placeholder="Search titles, authors..." aria-label="Search books">
+            <button type="submit" aria-label="Search">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </form>
+
+          <a href="account.html" class="icon-btn" aria-label="My Account" title="My Account">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </a>
+
+          <a href="wishlist.html" class="icon-btn" aria-label="Wishlist" title="Wishlist">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+            <span class="icon-badge">3</span>
+          </a>
+
+          <a href="cart.html" class="icon-btn" aria-label="Shopping Cart" title="Shopping Cart">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+            <span class="icon-badge">2</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <img src="images/hero-bookstore.jpg" alt="Sunlit luxury independent bookstore interior with forest green shelves" class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-eyebrow">Curated Literary Salon &amp; Fine Editions</span>
+          <h1 class="hero-title">Lose Yourself in Stories. <em>Find Yourself in Pages.</em></h1>
+          <p class="hero-lead">
+            Welcome to The Ivory Shelfâ€”an editorial sanctuary of clothbound classics, contemporary fiction, rare essays, and timeless illustrated editions thoughtfully selected for discerning readers.
+          </p>
+          <div class="hero-cta">
+            <a href="shop.html" class="btn btn-gold">Shop Now</a>
+            <a href="categories.html" class="btn btn-outline-ivory">Explore Collection</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <strong>14,500+</strong>
+              <span>Curated Volumes</span>
+            </div>
+            <div class="hero-stat">
+              <strong>11 Genres</strong>
+              <span>Literary Shelves</span>
+            </div>
+            <div class="hero-stat">
+              <strong>4.9 / 5</strong>
+              <span>Reader Satisfaction</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-spotlight" aria-label="Editor's Pick">
+          <span class="spotlight-label">Editor's Winter Pick</span>
+          <div class="spotlight-book">
+            <a href="book-details.html">
+              <img src="images/cover-celestial.jpg" alt="Atlas of Celestial Cartography hardcover edition">
+            </a>
+            <div>
+              <h3><a href="book-details.html">Atlas of Celestial Cartography</a></h3>
+              <p>By Julian Mercer</p>
+              <div class="spotlight-price">
+                <span>$36.00</span>
+                <span class="text-gold-dark">&#9733; 4.9</span>
+              </div>
+              <a href="book-details.html" class="btn btn-primary btn-sm">Inspect Edition</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Featured Books -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Curated Selections</span>
+            <h2 class="section-heading">Featured Books</h2>
+            <p class="section-subtitle">Handpicked clothbound editions chosen by our resident bibliophiles for the season.</p>
+          </div>
+          <a href="shop.html" class="btn btn-outline">View All Books</a>
+        </div>
+
+        <div class="books-grid">
+          <article class="book-card">
+            <span class="book-badge">Featured</span>
+            <a href="book-details.html" class="book-cover-wrap">
+              <img src="images/cover-conservatory.jpg" alt="The Conservatory of Silent Hours book cover">
+            </a>
+            <span class="book-meta-genre">Literary Fiction</span>
+            <h3 class="book-title"><a href="book-details.html">The Conservatory of Silent Hours</a></h3>
+            <p class="book-author">Eleanor Vance</p>
+            <div class="book-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="count">4.9 (142)</span>
+            </div>
+            <div class="book-footer">
+              <span class="book-price">$28.00</span>
+              <div class="book-card-actions">
+                <a href="#toast-wishlist" class="wish-mini" aria-label="Add to Wishlist" title="Add to Wishlist">&#9825;</a>
+                <a href="#toast-cart" class="btn btn-primary btn-sm">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <span class="book-badge gold">Collector's</span>
+            <a href="book-details.html" class="book-cover-wrap">
+              <img src="images/cover-celestial.jpg" alt="Atlas of Celestial Cartography book cover">
+            </a>
+            <span class="book-meta-genre">History &amp; Astronomy</span>
+            <h3 class="book-title"><a href="book-details.html">Atlas of Celestial Cartography</a></h3>
+            <p class="book-author">Julian Mercer</p>
+            <div class="book-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="count">4.9 (98)</span>
+            </div>
+            <div class="book-footer">
+              <span class="book-price">$36.00</span>
+              <div class="book-card-actions">
+                <a href="#toast-wishlist" class="wish-mini" aria-label="Add to Wishlist" title="Add to Wishlist">&#9825;</a>
+                <a href="#toast-cart" class="btn btn-primary btn-sm">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <a href="book-details.html" class="book-cover-wrap">
+              <img src="images/cover-mediterranean.jpg" alt="Letters from an Olive Grove book cover">
+            </a>
+            <span class="book-meta-genre">Romance</span>
+            <h3 class="book-title"><a href="book-details.html">Letters from an Olive Grove</a></h3>
+            <p class="book-author">Clara Moreau</p>
+            <div class="book-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="count">4.8 (116)</span>
+            </div>
+            <div class="book-footer">
+              <span class="book-price">$24.00</span>
+              <div class="book-card-actions">
+                <a href="#toast-wishlist" class="wish-mini" aria-label="Add to Wishlist" title="Add to Wishlist">&#9825;</a>
+                <a href="#toast-cart" class="btn btn-primary btn-sm">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <span class="book-badge">Signed</span>
+            <a href="book-details.html" class="book-cover-wrap">
+              <img src="images/cover-fantasy.jpg" alt="The Moths of Midnight Gate book cover">
+            </a>
+            <span class="book-meta-genre">Fantasy</span>
+            <h3 class="book-title"><a href="book-details.html">The Moths of Midnight Gate</a></h3>
+            <p class="book-author">Seraphina Thorne</p>
+            <div class="book-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="count">4.9 (175)</span>
+            </div>
+            <div class="book-footer">
+              <span class="book-price">$29.00</span>
+              <div class="book-card-actions">
+                <a href="#toast-wishlist" class="wish-mini" aria-label="Add to Wishlist" title="Add to Wishlist">&#9825;</a>
+                <a href="#toast-cart" class="btn btn-primary btn-sm">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bestselling Books -->
+    <section class="section-pad bg-beige" id="bestsellers">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Reader Favorites</span>
+            <h2 class="section-heading">Bestselling Books</h2>
+            <p class="section-subtitle">The most cherished and re-ordered titles across our community of readers.</p>
+          </div>
+          <a href="shop.html#bestsellers" class="btn btn-outline">Browse Bestsellers</a>
+        </div>
+
+        <div class="books-grid">
+          <article class="book-card">
+            <span class="book-badge gold">#1 Bestseller</span>
+            <a href="book-details.html" class="book-cover-wrap">
+              <img src="images/cover-mystery.jpg" alt="The Spiral Lantern book cover">
+            </a>
+            <span class="book-meta-genre">Mystery &amp; Thriller</span>
+            <h3 class="book-title"><a href="book-details.html">The Spiral Lantern</a></h3>
+            <p class="book-author">Arthur Blackwood</p>
+            <div class="book-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+              <span class="count">4.7 (204)</span>
+            </div>
+            <div class="book-footer">
+              <span class="book-price">$26.50</span>
+              <div class="book-card-actions">
+                <a href="#toast-wishlist" class="wish-mini" aria-label="Add to Wishlist">&#9825;</a>
+                <a href="#toast-cart" class="btn btn-primary btn-sm">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <span class="book-badge gold">Bestseller</span>
+            <a href="book-details.html" class="book-cover-wrap">
+              <img src="images/cover-poetry.jpg" alt="Pressed Flowers and Quiet Verse book cover">
+            </a>
+            <span class="book-meta-genre">Poetry</span>
+            <h3 class="book-title"><a href="book-details.html">Pressed Flowers &amp; Quiet Verse</a></h3>
+            <p class="book-author">Naomi Lindqvist</p>
+            <div class="book-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="count">4.8 (84)</span>
+            </div>
+            <div class="book-footer">
+              <span class="book-price">$21.00</span>
+              <div class="book-card-actions">
+                <a href="#toast-wishlist" class="wish-mini" aria-label="Add to Wishlist">&#9825;</a>
+                <a href="#toast-cart" class="btn btn-primary btn-sm">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <span class="book-badge gold">Bestseller</span>
+            <a href="book-details.html" class="book-cover-wrap">
+              <img src="images/cover-conservatory.jpg" alt="The Conservatory of Silent Hours book cover">
+            </a>
+            <span class="book-meta-genre">Fiction</span>
+            <h3 class="book-title"><a href="book-details.html">The Conservatory of Silent Hours</a></h3>
+            <p class="book-author">Eleanor Vance</p>
+            <div class="book-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="count">4.9 (142)</span>
+            </div>
+            <div class="book-footer">
+              <span class="book-price">$28.00</span>
+              <div class="book-card-actions">
+                <a href="#toast-wishlist" class="wish-mini" aria-label="Add to Wishlist">&#9825;</a>
+                <a href="#toast-cart" class="btn btn-primary btn-sm">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <span class="book-badge gold">Bestseller</span>
+            <a href="book-details.html" class="book-cover-wrap">
+              <img src="images/about-editorial.jpg" alt="On Stillness and Craft book cover">
+            </a>
+            <span class="book-meta-genre">Self-Help</span>
+            <h3 class="book-title"><a href="book-details.html">On Stillness and Craft</a></h3>
+            <p class="book-author">Marcus Sterling</p>
+            <div class="book-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+              <span class="count">4.7 (131)</span>
+            </div>
+            <div class="book-footer">
+              <span class="book-price">$25.00</span>
+              <div class="book-card-actions">
+                <a href="#toast-wishlist" class="wish-mini" aria-label="Add to Wishlist">&#9825;</a>
+                <a href="#toast-cart" class="btn btn-primary btn-sm">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Fresh Off the Press</span>
+            <h2 class="section-heading">New Arrivals</h2>
+            <p class="section-subtitle">First printings, newly translated works, and seasonal releases just added to our shelves.</p>
+          </div>
+          <a href="shop.html" class="btn btn-outline">See Latest Releases</a>
+        </div>
+
+        <div class="books-grid">
+          <article class="book-card">
+            <span class="book-badge">New</span>
+            <a href="book-details.html" class="book-cover-wrap">
+              <img src="images/cover-celestial.jpg" alt="The Architect of Starlight book cover">
+            </a>
+            <span class="book-meta-genre">Science Fiction</span>
+            <h3 class="book-title"><a href="book-details.html">The Architect of Starlight</a></h3>
+            <p class="book-author">K. S. Takahashi</p>
+            <div class="book-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="count">4.8 (63)</span>
+            </div>
+            <div class="book-footer">
+              <span class="book-price">$27.50</span>
+              <div class="book-card-actions">
+                <a href="#toast-wishlist" class="wish-mini" aria-label="Add to Wishlist">&#9825;</a>
+                <a href="#toast-cart" class="btn btn-primary btn-sm">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <span class="book-badge">New</span>
+            <a href="book-details.html" class="book-cover-wrap">
+              <img src="images/promo-collection.jpg" alt="Memoirs of a Paperbound Life book cover">
+            </a>
+            <span class="book-meta-genre">Biography</span>
+            <h3 class="book-title"><a href="book-details.html">Memoirs of a Paperbound Life</a></h3>
+            <p class="book-author">Beatrice Holloway</p>
+            <div class="book-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="count">4.9 (47)</span>
+            </div>
+            <div class="book-footer">
+              <span class="book-price">$30.00</span>
+              <div class="book-card-actions">
+                <a href="#toast-wishlist" class="wish-mini" aria-label="Add to Wishlist">&#9825;</a>
+                <a href="#toast-cart" class="btn btn-primary btn-sm">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <span class="book-badge">New</span>
+            <a href="book-details.html" class="book-cover-wrap">
+              <img src="images/cover-mediterranean.jpg" alt="Foundations of Classical Rhetoric book cover">
+            </a>
+            <span class="book-meta-genre">Academic Books</span>
+            <h3 class="book-title"><a href="book-details.html">Foundations of Classical Rhetoric</a></h3>
+            <p class="book-author">Prof. Henrik Lindholm</p>
+            <div class="book-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="count">4.8 (54)</span>
+            </div>
+            <div class="book-footer">
+              <span class="book-price">$42.00</span>
+              <div class="book-card-actions">
+                <a href="#toast-wishlist" class="wish-mini" aria-label="Add to Wishlist">&#9825;</a>
+                <a href="#toast-cart" class="btn btn-primary btn-sm">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <span class="book-badge">New</span>
+            <a href="book-details.html" class="book-cover-wrap">
+              <img src="images/cover-fantasy.jpg" alt="The Whispering Oak Storybook cover">
+            </a>
+            <span class="book-meta-genre">Children's Books</span>
+            <h3 class="book-title"><a href="book-details.html">The Whispering Oak Storybook</a></h3>
+            <p class="book-author">Oliver Finch</p>
+            <div class="book-rating">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="count">5.0 (90)</span>
+            </div>
+            <div class="book-footer">
+              <span class="book-price">$22.00</span>
+              <div class="book-card-actions">
+                <a href="#toast-wishlist" class="wish-mini" aria-label="Add to Wishlist">&#9825;</a>
+                <a href="#toast-cart" class="btn btn-primary btn-sm">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Browse by Categories -->
+    <section class="section-pad bg-beige">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Explore Our Rooms</span>
+            <h2 class="section-heading">Browse by Categories</h2>
+            <p class="section-subtitle">Step into eleven thoughtfully arranged literary departmentsâ€”from lyrical poetry to rare history.</p>
+          </div>
+          <a href="categories.html" class="btn btn-primary">All 11 Categories</a>
+        </div>
+
+        <div class="categories-grid">
+          <a href="categories.html#fiction" class="category-tile">
+            <img src="images/cover-conservatory.jpg" alt="Fiction Books">
+            <div class="category-tile-body">
+              <span>2,480 Titles</span>
+              <h3>Literary Fiction</h3>
+              <span class="category-link">Explore Shelf &rarr;</span>
+            </div>
+          </a>
+
+          <a href="categories.html#mystery" class="category-tile">
+            <img src="images/cover-mystery.jpg" alt="Mystery and Thriller Books">
+            <div class="category-tile-body">
+              <span>1,320 Titles</span>
+              <h3>Mystery &amp; Thriller</h3>
+              <span class="category-link">Explore Shelf &rarr;</span>
+            </div>
+          </a>
+
+          <a href="categories.html#fantasy" class="category-tile">
+            <img src="images/cover-fantasy.jpg" alt="Fantasy Books">
+            <div class="category-tile-body">
+              <span>1,590 Titles</span>
+              <h3>Fantasy &amp; Folklore</h3>
+              <span class="category-link">Explore Shelf &rarr;</span>
+            </div>
+          </a>
+
+          <a href="categories.html#romance" class="category-tile">
+            <img src="images/cover-mediterranean.jpg" alt="Romance Books">
+            <div class="category-tile-body">
+              <span>1,140 Titles</span>
+              <h3>Romance &amp; Epistolary</h3>
+              <span class="category-link">Explore Shelf &rarr;</span>
+            </div>
+          </a>
+
+          <a href="categories.html#history" class="category-tile">
+            <img src="images/cover-celestial.jpg" alt="History and Science Books">
+            <div class="category-tile-body">
+              <span>980 Titles</span>
+              <h3>History &amp; Science</h3>
+              <span class="category-link">Explore Shelf &rarr;</span>
+            </div>
+          </a>
+
+          <a href="categories.html#poetry" class="category-tile">
+            <img src="images/cover-poetry.jpg" alt="Poetry and Classics">
+            <div class="category-tile-body">
+              <span>740 Titles</span>
+              <h3>Poetry &amp; Philosophy</h3>
+              <span class="category-link">Explore Shelf &rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Special Promotional Banner -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="promo-banner">
+          <div class="promo-body">
+            <span class="eyebrow">Limited Seasonal Release</span>
+            <h2>The Collector's Linen Box â€” Save 20% on Three Curated Hardcovers</h2>
+            <p>
+              Wrapped in archival cream parchment and tied with antique gold silk ribbon, our Winter Salon Trio pairs three signed clothbound editions with hand-pressed botanical bookplates.
+            </p>
+            <div class="promo-perks">
+              <span>&#10022; Foil-Stamped Keepsake Box</span>
+              <span>&#10022; Free Express Dispatch</span>
+              <span>&#10022; Personal Gift Note</span>
+            </div>
+            <div>
+              <a href="shop.html" class="btn btn-gold">Claim Collector's Offer</a>
+            </div>
+          </div>
+          <div class="promo-image">
+            <img src="images/promo-collection.jpg" alt="Curated collector book bundle tied with antique gold ribbon">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Testimonials -->
+    <section class="section-pad bg-beige">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Reader Chronicles</span>
+            <h2 class="section-heading">Words From Our Patrons</h2>
+            <p class="section-subtitle">Reflections from collectors, book clubs, and everyday lovers of fine print.</p>
+          </div>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div>
+              <div class="quote-mark">&ldquo;</div>
+              <p class="testimonial-text">
+                Opening a parcel from The Ivory Shelf feels like stepping into a quiet European bookshop. The clothbound editions and parchment wrapping make every order an occasion.
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div>
+                <strong>Camille Desrosiers</strong>
+                <span>Literary Circle Member</span>
+              </div>
+              <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="quote-mark">&ldquo;</div>
+              <p class="testimonial-text">
+                Their curation never misses. I discovered three of my favorite contemporary novelists through the Editor's Pick shelf, and every book arrived in immaculate condition.
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div>
+                <strong>Dr. Alistair Bennett</strong>
+                <span>Oxford, UK</span>
+              </div>
+              <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="quote-mark">&ldquo;</div>
+              <p class="testimonial-text">
+                From rare history atlases to beautifully illustrated children's storybooks for my niece, The Ivory Shelf is my single trusted destination for meaningful gifts.
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div>
+                <strong>Meera Krishnan</strong>
+                <span>Collector &amp; Architect</span>
+              </div>
+              <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Subscription -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="newsletter-box">
+          <span class="eyebrow">The Ivory Dispatch</span>
+          <h2 class="section-heading">Receive Quiet Letters on New Printings</h2>
+          <p class="section-subtitle section-subtitle-center">
+            Join 18,000+ readers for monthly reading lists, early access to signed collector editions, and private salon invitations.
+          </p>
+
+          <form action="#newsletter-confirmed" method="get" class="newsletter-form">
+            <input type="email" name="newsletter_email" required placeholder="Enter your email address" aria-label="Email address for newsletter">
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+
+          <div id="newsletter-confirmed" class="target-notice" role="status">
+            Welcome to The Ivory Dispatch. Your subscription preference has been recordedâ€”watch your inbox for our next literary letter.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pure CSS Toast Feedback Targets -->
+  <div id="toast-cart" class="toast-banner" role="status">
+    <div>
+      <strong>Added to Your Reading Bag</strong>
+      <p>Your chosen edition has been placed in your shopping cart. <a href="cart.html" class="toast-link">View Cart &rarr;</a></p>
+    </div>
+    <a href="#" class="toast-close" aria-label="Dismiss">&times;</a>
+  </div>
+
+  <div id="toast-wishlist" class="toast-banner" role="status">
+    <div>
+      <strong>Saved to Your Wishlist</strong>
+      <p>Keep track of editions you adore on your wishlist. <a href="wishlist.html" class="toast-link">View Wishlist &rarr;</a></p>
+    </div>
+    <a href="#" class="toast-close" aria-label="Dismiss">&times;</a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="brand-emblem">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">THE IVORY SHELF</span>
+              <span class="brand-sub">A World of Stories, A Shelf of Dreams.</span>
+            </span>
+          </a>
+          <p class="footer-desc">
+            An independent literary sanctuary celebrating enduring storytelling, fine bookbinding, and the quiet joy of turning a fresh page.
+          </p>
+          <div class="social-links" aria-label="Social Media">
+            <a href="contact.html" aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="contact.html" aria-label="Facebook">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <a href="contact.html" aria-label="X Twitter">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Bookshop</h4>
+          <ul>
+            <li><a href="shop.html">All Books</a></li>
+            <li><a href="categories.html">Book Categories</a></li>
+            <li><a href="shop.html#bestsellers">Bestsellers</a></li>
+            <li><a href="book-details.html">Featured Edition</a></li>
+            <li><a href="about.html">Our Story</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Reader Services</h4>
+          <ul>
+            <li><a href="account.html">My Account</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+            <li><a href="login.html">Sign In / Register</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Flagship Salon</h4>
+          <ul>
+            <li>421 Veranda Lane, Literary Quarter</li>
+            <li>Mon &ndash; Sat: 9:30 AM &ndash; 8:30 PM</li>
+            <li>Sunday: 11:00 AM &ndash; 6:00 PM</li>
+            <li><a href="mailto:concierge@theivoryshelf.com">concierge@theivoryshelf.com</a></li>
+            <li><a href="contact.html">Contact &amp; Inquiries &rarr;</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 THE IVORY SHELF. All rights reserved.</p>
+        <p>Crafted with HTML5 &amp; CSS3 &bull; &ldquo;Lose Yourself in Stories. Find Yourself in Pages.&rdquo;</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
